@@ -1,0 +1,6 @@
+interface:
+  display_name: "脚本关键帧生成"
+  short_description: "把宣传片脚本拆解为连续关键帧并完成视觉质检与阶段交接"
+  default_prompt: "Use $generate-script-keyframes to turn an approved promotional-video outline into reviewed keyframes and video handoff data."
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"

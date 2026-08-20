@@ -1,0 +1,4 @@
+interface:
+  display_name: "宣传片全流程工作流"
+  short_description: "从想法到成片的宣传片全流程阶段化工作流与交付管理规范"
+  default_prompt: "Use $promo-video-workflow to organize a promotional video project from idea to final edit."

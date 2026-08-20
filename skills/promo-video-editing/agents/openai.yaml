@@ -1,0 +1,4 @@
+interface:
+  display_name: "宣传片最终剪辑建议"
+  short_description: "为宣传片成片提供时间线、节奏、声音、字幕、品牌与质检建议"
+  default_prompt: "Use $promo-video-editing to produce a tool-free final editing plan for my promotional video."

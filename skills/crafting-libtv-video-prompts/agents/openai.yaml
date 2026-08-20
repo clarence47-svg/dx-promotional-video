@@ -1,0 +1,4 @@
+interface:
+  display_name: "LibTV视频提示词编排"
+  short_description: "根据关键帧和素材生成可直接使用的视频提示词与剪辑交接方案"
+  default_prompt: "Use $crafting-libtv-video-prompts to turn approved keyframes and assets into LibTV video prompts and editing handoff notes."
